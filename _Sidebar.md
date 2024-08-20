@@ -20,12 +20,12 @@ _____
 + [Download](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/tree/main/Simulators/AGENT)
 + [How to cite CADMAS-AGENT Software](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/How-to-cite)
 _____
-### [**Documentation**]
-+ [Papers related to CADMAS-SURF/3D]
-+ [Papers related to CADMAS-SURF/3D2F]
-+ [Papers related to CADMAS-STR]
-+ [Papers related to CADMAS-AGENT]
-+ [Papers related to STOC-CADMAS]
+### [**Documentation**](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/Documentation)
++ [Papers related to CADMAS-SURF/3D]()
++ [Papers related to CADMAS-SURF/3D2F]()
++ [Papers related to CADMAS-STR]()
++ [Papers related to CADMAS-AGENT]()
++ [Papers related to STOC-CADMAS]()
 _____
 ### [**News and events**](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/News-and-events)
 + [30 August 2024 - CADMAS Workshop]
