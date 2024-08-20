@@ -21,7 +21,7 @@ _____
 + [How to cite CADMAS-AGENT Software](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/How-to-cite)
 _____
 ### [**Documentation**](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/Documentation)
-+ [Papers related to CADMAS-SURF/3D]()
++ [Papers related to CADMAS-SURF/3D](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/Papers-related-to-CADMAS%E2%80%90SURF-3D)
 + [Papers related to CADMAS-SURF/3D2F]()
 + [Papers related to CADMAS-STR]()
 + [Papers related to CADMAS-AGENT]()
