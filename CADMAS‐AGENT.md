@@ -1,0 +1,1 @@
+CADMAS-AGENT is a coupled analysis model of CADMAS-SURF/3D, which can analyze fluid behavior in three dimensions, and AGENT, an evacuation simulator based on potential theory. It enables wide-area inundation calculations and evacuation simulations that take into account local fluid behavior such as tsunami blockage around structures.
