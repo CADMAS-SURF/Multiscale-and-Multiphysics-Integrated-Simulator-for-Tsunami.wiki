@@ -1,1 +1,1 @@
-If you have questions or comments use the [Discussions]() forum. Otherwise, contact us at: [camas.surf3d@gmail.com](mailto:camas.surf3d@gmail.com)
+If you have questions or comments use the [Discussions](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/discussions) forum. Otherwise, contact us at: [camas.surf3d@gmail.com](mailto:camas.surf3d@gmail.com)
