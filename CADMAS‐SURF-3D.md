@@ -13,7 +13,7 @@ With CADMAS-SURF/3D, water levels, velocities, accelerations, and pressures are 
 
 More information about CADMAS-SURF/3D Software:
 
-+ [Main Features](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/--Main-Features)
++ [Main Features](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/Main-Features(CADMAS))
 + [Download](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/tree/main/Simulators/CADMAS-SURF-3D)
 + [How to cite](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/How-to-cite)
 + Get in touch
