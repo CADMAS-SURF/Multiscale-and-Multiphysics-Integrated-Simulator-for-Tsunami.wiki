@@ -30,4 +30,4 @@ _____
 ### [**News and events**]
 + [30 August 2024 - CADMAS Workshop]
 _____
-### [**Get in touch**]
+### [**Get in touch**](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/Get-in-touch)
