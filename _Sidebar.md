@@ -27,7 +27,7 @@ _____
 + [Papers related to CADMAS-AGENT]
 + [Papers related to STOC-CADMAS]
 _____
-### [**News and events**]
+### [**News and events**](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/News-and-events)
 + [30 August 2024 - CADMAS Workshop]
 _____
 ### [**Get in touch**](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/Get-in-touch)
