@@ -10,8 +10,8 @@ To minimize reflections, the model adopts Sommerfeld's radiation boundary and an
 The TimerDoor method is used for handling bubbles and droplets
 More information about CADMAS-SURF/3D2F Software:
 
-[Main Features](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/--Main-Features)
-[Download](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/tree/main/Simulators/CADMAS-SURF-3D2F)
-[How to cite](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/How-to-cite)
-Get in touch
-Frequent Q&A
++ [Main Features](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/--Main-Features)
++ [Download](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/tree/main/Simulators/CADMAS-SURF-3D2F)
++ [How to cite](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/How-to-cite)
++ Get in touch
++ Frequent Q&A
