@@ -8,7 +8,7 @@ CADMAS-STR is a coupled analysis model of the gas-liquid two-phase flow analysis
 
 More information about CADMAS-STR Software:
 
-+ [Main Features]()
++ [Main Features](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/Main-features(CADMAS%E2%80%90STR))
 + [Download](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/tree/main/Simulators/STR3D)
 + [How to cite](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/How-to-cite)
 + [Get in touch](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/CADMAS%E2%80%90STR/_edit)
