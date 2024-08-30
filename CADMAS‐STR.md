@@ -11,5 +11,5 @@ More information about CADMAS-STR Software:
 + [Main Features]()
 + [Download](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/tree/main/Simulators/STR3D)
 + [How to cite](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/How-to-cite)
-+ Get in touch
++ [Get in touch](https://github.com/CADMAS-SURF/Multiscale-and-Multiphysics-Integrated-Simulator-for-Tsunami/wiki/CADMAS%E2%80%90STR/_edit)
 + Frequent Q&A
